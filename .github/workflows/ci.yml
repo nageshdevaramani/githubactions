@@ -1,0 +1,11 @@
+name: First Workflow
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say Hello
+        run: echo "GitHub Actions is working!"
